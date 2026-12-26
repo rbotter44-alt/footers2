@@ -1,6 +1,6 @@
 {
   "items": [
-    
+
   ],
   "blocked": [
     {
@@ -8,6 +8,42 @@
       "tmdbId": 1288059,
       "title": "I Want Your Sex",
       "year": 2026
+    },
+    {
+      "type": "movie",
+      "tmdbId": 610781,
+      "title": "See You Soon",
+      "year": 2019
+    },
+    {
+      "type": "movie",
+      "tmdbId": 1440931,
+      "title": "See You Soon",
+      "year": 2025
+    },
+    {
+      "type": "movie",
+      "tmdbId": 1397485,
+      "title": "Girls Like Girls",
+      "year": 2026
+    },
+    {
+      "type": "movie",
+      "tmdbId": 1513996,
+      "title": "Maya & Samar",
+      "year": 2026
+    },
+    {
+      "type": "movie",
+      "tmdbId": 1281195,
+      "title": "Truly Naked",
+      "year": 2026
+    },
+    {
+      "type": "movie",
+      "tmdbId": 434203,
+      "title": "Newness",
+      "year": 2017
     }
   ]
 }
